@@ -1,0 +1,10 @@
+{
+    "privateUser": {
+    "email": "autotest_private_user@yopmail.com",
+    "password": "123456",
+    "name": "Private User",
+    "phone": "0555555500",
+    "registeredPhone": "0555555500",
+    "userId": "70724b43-4e66-4735-99fc-41bffe6dc5ff"
+  }
+}
