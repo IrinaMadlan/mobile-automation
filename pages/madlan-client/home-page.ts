@@ -29,6 +29,7 @@ export class HomePage extends BasePageMadlan {
     }
 
     async openSignupPopup() {
+        await expect(this.signupIcon).toBeVisible();
         await this.signupIcon.click();
     }
 

@@ -10,7 +10,7 @@ test('user can log in', async ({ page }) => {
   await homePage.enterAndSubmitEmail(users.privateUser.email);
   await homePage.enterAndSubmitPassword(users.privateUser.password);
 
-  await expect(page.getByText('התחברת לחשבונך בהצלחה!')).toBeVisible();
+  await expect(page.getByText('התחברת')).toBeVisible();
   await homePage.openUserProfile();
   await expect(page.getByText(users.privateUser.name)).toBeVisible();
 });

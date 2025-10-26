@@ -5,17 +5,13 @@ export const popupDisable = '&popups=disable';
 export const disableSSRParam = '&devDisableSSR=1';
 export const disableGoogleLoginParam = '&googleLogin=disable';
 
-export const addCredsToBaseUrl = () => {
-  return `https://${process.env.MADLAN_AUTH_USER}:${process.env.MADLAN_AUTH_PASSWORD}@${process.env.BASE_URL!.slice(8)}`;
-};
-
 export const createUrl = (
   path: string,
   disableSSR: boolean = false,
   disableGoogleLogin: boolean = true,
 ) => {
   const url: string =
-    addCredsToBaseUrl() +
+    process.env.BASE_URL +
     addAutomationParam(encodeHebrewWords(path)) +
     abTestsDisable +
     popupDisable +

@@ -7,11 +7,15 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@playwright/test": "^1.55.0",
+    "@playwright/test": "1.53.0",
     "@types/node": "^24.3.1",
+    "browserstack-node-sdk": "^1.45.3",
     "dotenv": "^17.2.2"
   },
   "scripts": {
-    "tests:inject-secrets:staging": "vault_helper.pex inject-secrets -p madlan -e stage"
+    "tests:inject-secrets:staging": "vault_helper.pex inject-secrets -p madlan -e stage",
+    "postinstall": "npm update browserstack-node-sdk",
+    "tests:bs:staging": "browserstack-node-sdk playwright test",
+    "tests:runner:staging": "playwright test"
   }
 }

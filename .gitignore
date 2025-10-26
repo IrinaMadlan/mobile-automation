@@ -15,5 +15,10 @@ dist/
 build/
 
 # logs & system files
+log/
 *.log
 .DS_Store
+*.err
+browserstackSetupConfig.json
+playwright-browserstack-sdk.config.temp.json
+playwright-browserstack-sdk.config.ts
